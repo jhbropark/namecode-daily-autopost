@@ -1,11 +1,15 @@
-BARNARD.MOLECULAR — Barnard 68: Dark Molecular Cloud.
-NASA APOD 2026-11-29.
+검은 화면을 비스듬히 가로지르는 먼지 덩어리 한가운데서 빛이 터져 나옵니다. 6초 동안 시점이 덩어리 주위를 천천히 돌고, 배경의 별들이 그 뒤로 밀려납니다.
 
-APOD 설명문으로 만든 AI 이미지 한 장을 9:16으로 움직였습니다.
-One AI frame from today's APOD description, set in motion at 9:16.
+NASA APOD 2026년 11월 29일은 바너드 68입니다. 한때 하늘에 뚫린 구멍으로 여겨졌던 자리인데, 지금은 먼지와 분자가스가 빽빽하게 모여 뒤쪽 별빛을 거의 전부 삼키는 암흑 분자운으로 봅니다. 뱀주인자리 방향에 있고, 중심에 별이 하나도 비치지 않는다는 점이 이 구름이 비교적 가깝다는 근거가 됐습니다. 약 500광년 거리, 폭은 반 광년입니다. 이런 구름의 속은 우주에서 가장 차갑고 고립된 곳에 속합니다.
 
-Original image: FORS Team , 8.2-meter VLT Antu , ESO / NASA APOD
+원문의 바너드 68은 중심이 완전히 검습니다. 화면 한가운데의 빛은 거기에 없습니다. 이 구름이 언젠가 붕괴해 새 별계를 만들 가능성이 있다는 문장 하나를, 결과부터 먼저 그려 본 해석입니다. 실제 촬영이 아니라 설명문을 읽고 만든 AI 이미지입니다.
 
-APOD: https://science.nasa.gov/apod/?date=261129
+지난번에 남긴 질문은 색 없이 입자 밀도만으로 앞뒤를 가를 수 있느냐였습니다. 오늘은 덩어리가 별을 가리는 쪽으로 답이 나왔습니다. 다음에는 중심을 정말 비워 두고, 가려진 별의 수만으로 구름의 두께가 읽히는지 보려 합니다.
 
-#namecode #nasaapod #aiart #barnard
+매일 다른 우주를 흑백 움직임으로 봅니다. 이어서 보려면 팔로우.
+
+원본 APOD: Barnard 68: Dark Molecular Cloud (2026.11.29)
+Credit: FORS Team, 8.2-meter VLT Antu, ESO
+https://science.nasa.gov/apod/?date=261129
+
+#namecode #barnard68 #generativeart
