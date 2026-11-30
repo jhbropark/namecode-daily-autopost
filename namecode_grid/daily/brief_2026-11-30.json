@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "apod_title": "Supermoon Before Star Cluster",
+  "work_name": "CLUSTER",
+  "label": "namecode - CLUSTER | 18.258",
+  "source": null,
+  "prompt": "Visual subject: Supermoon Before Star Cluster.\nScene context from the APOD description: Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster , which is far in the distance. The technical term for the event is a conjunction , and the Moon is famous for its passings near all planets and several well-known bright stars .\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "Supermoon Before Star Cluster",
+  "visual_context": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster , which is far in the distance. The technical term for the event is a conjunction , and the Moon is famous for its passings near all planets and several well-known bright stars .",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261130",
+  "explanation": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster , which is far in the distance. The technical term for the event is a conjunction , and the Moon is famous for its passings near all planets and several well-known bright stars . The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka , Bangladesh , last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow . The full Moon captured, known in some cultures as a Beaver Moon , was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon .",
+  "attribution": "Zubuyer Kaolin"
+}
