@@ -1,11 +1,15 @@
-MESSENGER.FIRST — MESSENGER's First Day.
-NASA APOD 2026-12-05.
+분화구로 덮인 어두운 행성 원반의 오른쪽 가장자리에만 빛이 걸려 있습니다. 6초 동안 그 빛의 띠가 표면을 따라 천천히 옮겨 가고, 지나간 자리의 분화구는 다시 어둠에 묻힙니다.
 
-APOD 설명문으로 만든 AI 이미지 한 장을 9:16으로 움직였습니다.
-One AI frame from today's APOD description, set in motion at 9:16.
+NASA APOD 2026년 12월 5일은 수성에서 보낸 '첫 하루'입니다. 태양일은 정오에서 다음 정오까지인데, 지구에서는 24시간이고 수성에서는 약 176일입니다. 2011년 4월 궤도에 들어간 메신저 탐사선은 그 하루 동안 수성 표면을 거의 전부 찍었습니다. 그 자료로 픽셀당 250m 흑백 지도와 1km 컬러 지도를 만들었고, 두 지도 모두 동경 75도 자오선을 가운데 둡니다.
 
-Original image: NASA / JHU APL / CIW / NASA APOD
+원문에 실린 사진은 수천 장을 균일한 조명 조건으로 이어 붙인 평면 지도입니다. 거기에는 낮과 밤의 경계가 아예 없습니다. 이 화면은 반대로 갔습니다. 176일짜리 하루를 빛이 한 번 지나가는 일로 바꿔 본 해석이고, 실제 촬영이 아니라 설명문을 읽고 만든 AI 이미지입니다.
 
-APOD: https://science.nasa.gov/apod/?date=261205
+다음에는 빛을 멈춰 세우고, 분화구 그림자의 길이만으로 시간이 읽히는지 보려 합니다.
 
-#namecode #nasaapod #aiart #messenger
+매일 다른 우주를 흑백 움직임으로 봅니다. 이어서 보려면 팔로우.
+
+원본 APOD: MESSENGER's First Day (2026.12.05)
+Credit: NASA / JHU APL / CIW
+https://science.nasa.gov/apod/?date=261205
+
+#namecode #mercury #generativeart
