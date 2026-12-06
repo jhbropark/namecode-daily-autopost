@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06",
+  "apod_title": "Parker: Sounds of the Solar Wind",
+  "work_name": "SOLAR",
+  "label": "namecode - SOLAR | 04.869",
+  "source": null,
+  "prompt": "Visual subject: Parker: Sounds of the Solar Wind.\nScene context from the APOD description: What does the solar wind sound like? A wind of fast moving particles blows out from our Sun , and although space transmits sound poorly , particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound . The disarming audio track of the featured video recounts several of these reverberations , including spooky-sounding plasma oscillations ( heard first ), hurricane-sounding whistler mode waves ( heard next ), and hard-to-describe dispersive chirping waves ( heard last ).\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "Parker: Sounds of the Solar Wind",
+  "visual_context": "What does the solar wind sound like? A wind of fast moving particles blows out from our Sun , and although space transmits sound poorly , particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound . The disarming audio track of the featured video recounts several of these reverberations , including spooky-sounding plasma oscillations ( heard first ), hurricane-sounding whistler mode waves ( heard next ), and hard-to-describe dispersive chirping waves ( heard last ).",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261206",
+  "explanation": "What does the solar wind sound like? A wind of fast moving particles blows out from our Sun , and although space transmits sound poorly , particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound . The disarming audio track of the featured video recounts several of these reverberations , including spooky-sounding plasma oscillations ( heard first ), hurricane-sounding whistler mode waves ( heard next ), and hard-to-describe dispersive chirping waves ( heard last ). Also impressive is the video's time-lapse visual track which shows Parker's view to the side of its sun shield, and where the planets Earth , Jupiter , Mercury and Venus appear in succession, interspersed with bursts of powerful cosmic ray s impacting the imager. The nature of the solar wind near Mercury is surprisingly different from near the Earth, and much study is underway to better understand the differences.",
+  "attribution": "NASA , JHUAPL , Naval Research Lab , Parker Solar Probe ; Processing: Avi Solomon"
+}
