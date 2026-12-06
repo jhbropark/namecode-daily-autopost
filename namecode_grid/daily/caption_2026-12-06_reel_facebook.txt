@@ -1,10 +1,14 @@
-SOLAR — Parker: Sounds of the Solar Wind. NASA APOD 2026-12-06.
+어두운 행성 원반이 화면 왼쪽에 걸려 있고, 오른쪽 가장자리 한 점에서 빛이 터져 나옵니다. 6초 동안 미세한 입자들이 왼쪽에서 그 점으로 빨려 들어오고, 끝에서는 반대로 오른쪽 바깥을 향해 한꺼번에 흩어집니다. 색은 쓰지 않았고, 밝기 차이와 입자의 방향만으로 흐름을 만들었습니다.
 
-AI 이미지 한 장에서 출발한 9:16 영상입니다. 망원경 사진이 아닙니다.
-A 9:16 clip built from a single AI frame — not from the telescope image.
+출처는 2026년 12월 6일 NASA APOD 'Parker: Sounds of the Solar Wind'입니다. 태양풍은 태양에서 빠르게 불어 나가는 입자의 흐름입니다. 우주는 소리를 거의 전하지 못하지만, 태양 가까이 접근한 파커 솔라 프로브가 기록한 입자 충돌과 변화하는 자기장 데이터를 소리로 옮기면 들을 수 있습니다. 원문이 소개한 음향 트랙에는 유령 같은 플라스마 진동이 먼저, 태풍 소리를 닮은 휘슬러 모드 파동이 그다음, 설명하기 어려운 분산 처프 파동이 마지막에 나옵니다. 같은 영상의 타임랩스 화면에는 태양 차폐막 옆으로 지구와 목성, 수성과 금성이 차례로 지나가고, 그 사이사이 강한 우주선이 이미저에 부딪치며 섬광을 남깁니다. 수성 근처의 태양풍은 지구 근처와 놀랄 만큼 다르고, 그 차이를 이해하려는 연구가 진행 중입니다.
 
-Original image: NASA , JHUAPL , Naval Research Lab , Parker Solar Probe ; Processing: Avi Solomon / NASA APOD
+바꾼 것은 분명합니다. 원문의 핵심은 소리이고, 여기에는 소리도 파형도 없습니다. 탐사선의 시점도, 차례로 지나가는 네 행성도, 우주선 섬광도 화면에 없습니다. 남긴 것은 방향 하나입니다. 바깥에서 한 점으로 모였다가 다시 바깥으로 풀리는 입자의 움직임으로, 소리로 번역된 그 흐름을 눈에 보이는 흐름으로 바꿔 놓았습니다. 행성 원반과 표면의 결도 설명문을 바탕으로 만든 AI 이미지이며 관측 사진의 재현이 아닙니다.
 
-원본과 해설 / original and write-up: https://science.nasa.gov/apod/?date=261206
+다음 실험에서는 입자가 흩어지는 속도만 절반으로 낮춰 보려 합니다. 같은 구도에서 흐름이 폭발이 아니라 바람으로 읽히는지가 궁금합니다.
 
-#namecode #nasaapod #solar
+매일 다른 우주를 흑백의 움직임으로 봅니다. 이어서 보려면 팔로우.
+
+원본 APOD: https://science.nasa.gov/apod/?date=261206
+Credit: NASA, JHUAPL, Naval Research Lab, Parker Solar Probe; Processing: Avi Solomon
+
+#namecode #solarwind #mediaart

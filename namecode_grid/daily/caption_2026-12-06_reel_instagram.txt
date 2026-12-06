@@ -1,11 +1,15 @@
-SOLAR — Parker: Sounds of the Solar Wind.
-NASA APOD 2026-12-06.
+행성 원반의 오른쪽 가장자리 한 점에서 빛이 터져 나옵니다. 6초 동안 미세한 입자들이 그 점으로 빨려 들어갔다가, 마지막에는 오른쪽 바깥으로 한꺼번에 흩어집니다.
 
-APOD 설명문으로 만든 AI 이미지 한 장을 9:16으로 움직였습니다.
-One AI frame from today's APOD description, set in motion at 9:16.
+NASA APOD 2026년 12월 6일의 주제는 태양풍의 '소리'입니다. 우주는 소리를 거의 전하지 못하지만, 태양 가까이 날아간 파커 솔라 프로브가 받은 입자 충돌과 자기장 변화 데이터를 소리로 옮기면 들을 수 있습니다. 유령 같은 플라스마 진동, 태풍 소리를 닮은 휘슬러파, 설명하기 어려운 처프음이 차례로 나옵니다. 원문은 수성 근처의 태양풍이 지구 근처와 많이 다르다고 적었습니다.
 
-Original image: NASA , JHUAPL , Naval Research Lab , Parker Solar Probe ; Processing: Avi Solomon / NASA APOD
+이번에 바꾼 것은 방향 하나입니다. 소리를 빼고 입자의 움직임만 남겨서, 모였다가 풀리는 한 번의 흐름으로 만들었습니다. 원문 영상에 담긴 탐사선 시점, 차례로 지나가는 지구와 목성과 수성과 금성, 우주선이 남기는 섬광은 이 화면에 없습니다. 실제 촬영이 아니라 설명문을 읽고 만든 AI 이미지입니다.
 
-APOD: https://science.nasa.gov/apod/?date=261206
+다음에는 입자가 흩어지는 속도만 절반으로 낮춰서, 같은 흐름이 폭발이 아니라 바람으로 읽히는지 확인해 보려 합니다.
 
-#namecode #nasaapod #aiart #solar
+매일 다른 우주를 흑백 움직임으로 봅니다. 이어서 보려면 팔로우.
+
+원본 APOD: Parker: Sounds of the Solar Wind (2026.12.06)
+Credit: NASA, JHUAPL, Naval Research Lab, Parker Solar Probe; Processing: Avi Solomon
+https://science.nasa.gov/apod/?date=261206
+
+#namecode #solarwind #generativeart
