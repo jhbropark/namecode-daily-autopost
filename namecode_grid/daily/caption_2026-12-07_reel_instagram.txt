@@ -1,11 +1,13 @@
-DEEP.ANDROMEDA — Deep Andromeda.
-NASA APOD 2026-12-07.
+가장자리가 먼지로 갉아먹힌 원반 하나가 화면을 비스듬히 가로지릅니다. 6초 동안 시점은 뒤로 물러나고, 꽉 차 있던 중심은 검은 여백 속 작은 섬이 됩니다.
 
-APOD 설명문으로 만든 AI 이미지 한 장을 9:16으로 움직였습니다.
-One AI frame from today's APOD description, set in motion at 9:16.
+오늘 NASA APOD의 대상은 안드로메다 은하(M31)입니다. 지구에서 가장 가까운 큰 나선은하라 익숙한 얼굴이지만, 공개된 사진은 2년에 걸쳐 약 250시간을 노출한 깊은 초상이라 평소 보이지 않던 것까지 담겼습니다. 은하 둘레의 산소·수소 가스 필라멘트는 대부분 우리 은하 쪽 전경에 있을 가능성이 크다고 설명합니다.
 
-Original image: Kay Ogetay / NASA APOD
+이번에 바꾼 변수는 거리 하나입니다. 클로즈업에서 전체 구도로 물러나는 움직임만 넣었습니다. 화면에 실제로 있는 것은 어두운 먼지 띠, 타오르는 중심, 알갱이로 흩어진 원반입니다. 원문의 붉고 푸른 필라멘트와 색은 흑백 해석에서 빠졌습니다. 실제 촬영이 아니라 설명문을 읽고 만든 AI 이미지입니다.
 
-APOD: https://science.nasa.gov/apod/?date=261207
+한 장면을 골라 한 가지 움직임으로 바꾸는 실험을 계속 올립니다.
 
-#namecode #nasaapod #aiart #deep
+다음에는 물러나는 대신 먼지 띠 한 줄만 따라가 보면 어떻게 보일까요.
+
+Credit & Copyright: Kay Ogetay
+출처: https://science.nasa.gov/apod/?date=261207
+#namecode #안드로메다 #AI아트
