@@ -1,10 +1,13 @@
-NEBULA — Carina Nebula Complex from Roman Space Telescope. NASA APOD 2026-12-08.
+밝은 매듭에서 실처럼 가는 빛줄기가 사방으로 뻗고, 그 틈마다 검은 먼지 덩어리가 끼어 있습니다. 6초 동안 매듭은 거의 알아채기 어려울 만큼만 돌고, 화면을 덮고 있던 희뿌연 가스는 서서히 어둠으로 물러납니다.
 
-AI 이미지 한 장에서 출발한 9:16 영상입니다. 망원경 사진이 아닙니다.
-A 9:16 clip built from a single AI frame — not from the telescope image.
+오늘(2026년 12월 8일) NASA 오늘의 천문 사진은 'Carina Nebula Complex from Roman Space Telescope'입니다. 지구에서 볼 수 있는 가장 분주한 별 생성 구역 중 하나인 용골자리 성운 복합체를, NASA의 새 낸시 그레이스 로먼 우주망원경이 담았습니다. 공개된 이미지는 이 망원경이 찍은 첫 이미지 가운데 하나이고, 어린 별 주변의 빛나는 가스와 어두운 먼지에서 지금까지 보이지 않던 세부가 드러났다고 설명합니다. 원문은 이 넓은 시야 안에 2022년 제임스 웹 우주망원경이 촬영한 '코스믹 클리프'가 중앙 거품 오른쪽 아래에 들어 있다는 점, 그리고 대부분 적외선으로 찍힌 이 사진을 가시광 색에 대응시켜 왼쪽 위의 푸른 가스 원호까지 보이게 했다는 점을 함께 적고 있습니다.
 
-Original image: NASA , STScI , Caltech/IPAC ; Processing: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC) / NASA APOD
+namecode는 사진을 복제하지 않고 설명문을 읽어 흑백 한 장면으로 다시 만듭니다. 이번 작업에서 고른 표현 변수는 '회전' 하나였습니다. 중심의 매듭이 아주 조금 도는 동안, 주변 가스의 밝기만 빠지도록 두었습니다.
 
-원본과 해설 / original and write-up: https://science.nasa.gov/apod/?date=261208
+무엇이 실제이고 무엇이 해석인지 적어 둡니다. 빛나는 가스와 그 안에 박힌 어두운 먼지 덩어리는 원문 설명과 이어집니다. 반면 로먼이 담은 넓은 시야, 코스믹 클리프의 위치, 적외선을 가시광으로 옮긴 색과 푸른 원호는 이 흑백 화면에 없습니다. 이 영상은 천체 관측 영상이 아니라 텍스트에서 출발한 AI 이미지입니다.
 
-#namecode #nasaapod #nebula
+다음 실험의 질문은 이렇습니다. 회전을 빼고 먼지 덩어리 하나만 화면 가운데 남기면, 같은 성운이 어떻게 달라질까요.
+
+Credit: NASA, STScI, Caltech/IPAC; Processing: J. DePasquale, A. Pagan, R. Hurt, D. Fadda, M. Rizzo
+출처: https://science.nasa.gov/apod/?date=261208
+#namecode #용골자리성운 #AI아트

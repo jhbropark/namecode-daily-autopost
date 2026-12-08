@@ -1,11 +1,13 @@
-NEBULA — Carina Nebula Complex from Roman Space Telescope.
-NASA APOD 2026-12-08.
+밝게 타는 매듭 하나에서 가는 실 같은 빛줄기가 사방으로 뻗어 나가고, 그 사이사이에 검은 먼지 덩어리가 박혀 있습니다. 6초 동안 매듭은 거의 느껴지지 않을 만큼 돌고, 주변을 덮고 있던 희뿌연 가스는 어둠 쪽으로 물러납니다.
 
-APOD 설명문으로 만든 AI 이미지 한 장을 9:16으로 움직였습니다.
-One AI frame from today's APOD description, set in motion at 9:16.
+오늘 NASA APOD의 대상은 용골자리 성운 복합체입니다. NASA의 새 낸시 그레이스 로먼 우주망원경이 찍은 첫 이미지 가운데 하나로, 어린 별 주변의 빛나는 가스와 어두운 먼지에서 그동안 보이지 않던 세부가 드러났다고 설명합니다.
 
-Original image: NASA , STScI , Caltech/IPAC ; Processing: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC) / NASA APOD
+이번에 바꾼 변수는 회전 하나입니다. 중심이 아주 조금 도는 동안 주변 밝기만 빠지게 두었습니다. 화면에 실제로 있는 것은 빛나는 가스와 그 안에 박힌 어두운 먼지입니다. 원문의 넓은 시야와 코스믹 클리프, 적외선을 가시광 색으로 옮긴 푸른 가스 원호는 이 흑백 해석에 없습니다. 실제 촬영이 아니라 설명문을 읽고 만든 AI 이미지입니다.
 
-APOD: https://science.nasa.gov/apod/?date=261208
+한 장면을 골라 한 가지 움직임으로 바꾸는 실험을 계속 올립니다.
 
-#namecode #nasaapod #aiart #nebula
+다음에는 회전 대신 먼지 덩어리 하나만 중심에 두면 어떻게 보일까요.
+
+Credit: NASA, STScI, Caltech/IPAC; Processing: J. DePasquale, A. Pagan, R. Hurt, D. Fadda, M. Rizzo
+출처: https://science.nasa.gov/apod/?date=261208
+#namecode #용골자리성운 #AI아트
