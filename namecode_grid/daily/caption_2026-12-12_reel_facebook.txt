@@ -1,10 +1,10 @@
-PHAETHON.BROOD — Phaethon's Brood. NASA APOD 2026-12-12.
+거친 암석 덩어리의 양끝에서 가느다란 빛줄기가 별 사이를 가릅니다. 6초 동안 시점은 천천히 그 주변을 돌고, 미세한 입자와 배경의 별이 서로 다른 속도로 미끄러집니다.
 
-AI 이미지 한 장에서 출발한 9:16 영상입니다. 망원경 사진이 아닙니다.
-A 9:16 clip built from a single AI frame — not from the telescope image.
+NASA APOD 2026-12-12의 주제는 3200 Phaethon과 Geminid 유성우를 만든 유성체 흐름입니다. 화면은 그 맥락을 그대로 촬영한 것이 아니라, 설명문 속 ‘빠르게 움직이는 소행성의 짧은 흔적과 평행한 작은 줄무늬’를 흑백 AI 이미지와 움직임으로 다시 만든 것입니다. 망원경 사진이 아닙니다.
 
-Original image: Mikiya Sato ( Nippon Meteor Society ) / NASA APOD
+이 장면에서 남긴 것은 암석 표면, 대각선 빛줄기, 주변 입자의 흐름이고, 실제 관측 이미지의 별자리 배치와 사진 디테일은 재현하지 않았습니다.
 
-원본과 해설 / original and write-up: https://science.nasa.gov/apod/?date=261212
+원본 이미지: Mikiya Sato (Nippon Meteor Society) / NASA APOD
+원문과 해설: https://science.nasa.gov/apod/?date=261212
 
-#namecode #nasaapod #phaethon
+#namecode #phaethon #aiart
