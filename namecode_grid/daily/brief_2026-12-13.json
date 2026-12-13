@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-13",
+  "apod_title": "Geminid Meteors over MAGIC Telescopes",
+  "work_name": "METEOR",
+  "label": "namecode - METEOR | 49.815",
+  "source": null,
+  "prompt": "Visual subject: Geminid Meteors over MAGIC Telescopes.\nScene context from the APOD description: What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System . The dust grains originated from asteroid 3200 Phaethon , which produced last year's remarkably active Geminid meteor shower .\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "Geminid Meteors over MAGIC Telescopes",
+  "visual_context": "What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System . The dust grains originated from asteroid 3200 Phaethon , which produced last year's remarkably active Geminid meteor shower .",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261213",
+  "explanation": "What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System . The dust grains originated from asteroid 3200 Phaethon , which produced last year's remarkably active Geminid meteor shower . This week, this year's Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year. The flashing meteor streak s can be traced back to the shower's sky radiant in the constellation Gemini . Also visible are the central band of our Milky Way Galaxy and iconic nebulas in the adjacent constellation Orion. Conversely , traveling at the speed of light , cosmic gamma rays impacting Earth's atmosphere generated showers too, but showers of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the LST -1 and MAGIC telescope s, Earth-based gamma-ray observatories on the Canary Island of La Palma , Spain .",
+  "attribution": "Marcin Rosadziński"
+}
