@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-14",
+  "apod_title": "Wings of the Seagull Nebula",
+  "work_name": "NEBULA",
+  "label": "namecode - NEBULA | 50.084",
+  "source": null,
+  "prompt": "Visual subject: Wings of the Seagull Nebula.\nScene context from the APOD description: This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago.\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "Wings of the Seagull Nebula",
+  "visual_context": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago.",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261214",
+  "explanation": "This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon . They are colored red from the glow of hydrogen gas. These wings were likely caused by an older and now fading shockwave driven by supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: Thor's Helmet .",
+  "attribution": "Yaguang Wan"
+}
