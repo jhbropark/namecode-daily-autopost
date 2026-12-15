@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "apod_title": "Filaments on the Rotating Sun",
+  "work_name": "FILAMENT",
+  "label": "namecode - FILAMENT | 07.053",
+  "source": null,
+  "prompt": "Visual subject: Filaments on the Rotating Sun.\nScene context from the APOD description: Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere . As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch.\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "Filaments on the Rotating Sun",
+  "visual_context": "Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere . As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch.",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261215",
+  "explanation": "Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere . As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why? Because the Sun isn't solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “ differential rotation ,” meaning different parts rotate at different speeds . The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun's magnetic fields, powering flares and eruptions . By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.",
+  "attribution": "Alessandro Ravagnin ( Unione Astrofili Italiani )"
+}
