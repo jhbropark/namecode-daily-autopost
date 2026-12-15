@@ -114,5 +114,25 @@ class BrandPrompt(unittest.TestCase):
         self.assertIn('Explicit manual IG/FB publish approval after brand review', text)
 
 
+class UnverifiedLabel(unittest.TestCase):
+    def test_missing_source_quantity_is_explicitly_unverified(self):
+        brief = apod.build_brief('2026-12-15', 'A Scene Without A Number', 'SCENE',
+                                 'UNVERIFIED', 'prompt', explanation='A scene with no measured quantity.')
+        self.assertEqual(brief['label'], 'namecode - SCENE | UNVERIFIED')
+
+    def test_main_does_not_reintroduce_synthetic_decimal_labels(self):
+        out = io.StringIO()
+        with (
+            patch.object(sys, 'argv', ['apod_namecode.py', '--subject', 'Lunar Farside',
+                                       '--date', 'manual', '--dry-run']),
+            patch.object(apod, 'load_dotenv'),
+            contextlib.redirect_stdout(out),
+        ):
+            apod.main()
+        brief = json.loads(out.getvalue())
+        self.assertEqual(brief['label'], 'namecode - LUNAR | UNVERIFIED')
+        self.assertEqual(brief['label_source'], 'unavailable')
+
+
 if __name__ == '__main__':
     unittest.main()
