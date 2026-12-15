@@ -45,7 +45,7 @@ class PublishStatusTests(unittest.TestCase):
             channel="instagram", approved=True, outcome="success", token_present=True,
         )
         self.assertEqual(result["state"], "accepted")
-        self.assertIn("live-publication proof", result["evidence"])
+        self.assertIn("live visibility still requires verification", result["evidence"])
 
 
 if __name__ == "__main__":
