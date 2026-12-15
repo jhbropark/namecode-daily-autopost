@@ -295,7 +295,8 @@ jobs:
   # Instagram call, so it never duplicates a feed post that already went out.
   fb-only:
     runs-on: ubuntu-24.04
-    if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.fb_only == 'true' && github.event.inputs.test_only != 'true' }}
+    # Facebook-only publishing also requires the same explicit approval gate.
+    if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.fb_only == 'true' && github.event.inputs.publish == 'true' && github.event.inputs.test_only != 'true' }}
     env:
       FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
       FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
