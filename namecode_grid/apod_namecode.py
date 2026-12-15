@@ -293,7 +293,8 @@ def sim_value(seed):
 
 
 # Label value = real astronomical data pulled from the APOD text (option D).
-# Ordered by preference; first match wins. Falls back to sim_value().
+# Ordered by preference; first match wins. If no source quantity exists, use
+# an explicit UNVERIFIED marker instead of inventing a decimal value.
 ASTRO_PATTERNS = [
     # Preserve thousands separators so "1,200 light-years" cannot become "200 ly".
     (r"magnitude[s]?\s+(?:of\s+)?(-?[\d,]+(?:\.\d+)?)", "mag {0}"),
@@ -598,10 +599,13 @@ def main():
         attribution = apod.get("copyright")
 
     name = a.name or derive_name(title, explanation)
-    value = astro_value(explanation) or astro_value(title) or sim_value(f"{date}:{name}")
+    source_value = astro_value(explanation) or astro_value(title)
+    value = source_value or "UNVERIFIED"
+    label_source = "apod_text" if source_value else "unavailable"
     prompt = build_prompt(subject, explanation)
     brief = build_brief(date, title, name, value, prompt, src_url=src_url,
                         explanation=explanation, attribution=attribution)
+    brief["label_source"] = label_source
     print(json.dumps(brief, ensure_ascii=False, indent=2))
     if a.brief_out:
         with open(a.brief_out, "w", encoding="utf-8") as fh:
