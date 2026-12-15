@@ -203,6 +203,33 @@ jobs:
           fi
           MESSAGE="$MSG" python namecode_grid/notify_telegram.py
 
+      - name: Write explicit publication status
+        if: ${{ always() }}
+        run: |
+          set -euo pipefail
+          python namecode_grid/publish_status.py \
+            --output /tmp/namecode-publication-status.json \
+            --date "${{ steps.gen.outputs.date || github.event.inputs.date || '' }}" \
+            --event "${{ github.event_name }}" \
+            --run-id "${{ github.run_id }}" \
+            --publish-approved "${{ github.event.inputs.publish == 'true' }}" \
+            --gen-outcome "${{ steps.gen.outcome }}" \
+            --gen-fresh "${{ steps.gen.outputs.fresh }}" \
+            --ig-outcome "${{ steps.pub.outcome }}" \
+            --fb-outcome "${{ steps.fbpub.outcome }}" \
+            --ig-log /tmp/pub.txt \
+            --fb-log /tmp/fbpub.txt \
+            --ig-token-present "${{ env.IG_ACCESS_TOKEN != '' }}" \
+            --fb-token-present "${{ env.FB_PAGE_TOKEN != '' }}"
+
+      - name: Upload publication status artifact
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: namecode-publication-status-${{ github.run_id }}
+          path: /tmp/namecode-publication-status.json
+          if-no-files-found: error
+
 
   validate:
     runs-on: ubuntu-24.04
@@ -225,7 +252,8 @@ jobs:
             namecode_grid/krea_reel.py \
             namecode_grid/ig_publish.py \
             namecode_grid/fb_publish.py \
-            namecode_grid/notify_telegram.py
+            namecode_grid/notify_telegram.py \
+            namecode_grid/publish_status.py
 
       - name: Test namecode captions and archive without publishing
         run: |
