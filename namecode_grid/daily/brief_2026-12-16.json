@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-16",
+  "apod_title": "LBN 777: the Baby Eagle Nebula",
+  "work_name": "NEBULA",
+  "label": "namecode - NEBULA | 50.727",
+  "source": null,
+  "prompt": "Visual subject: LBN 777: the Baby Eagle Nebula.\nScene context from the APOD description: From Baby Eagle to baby stars! Today’s image reveals LBN 777 , also known as the Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas .\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "LBN 777: the Baby Eagle Nebula",
+  "visual_context": "From Baby Eagle to baby stars! Today’s image reveals LBN 777 , also known as the Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas .",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261216",
+  "explanation": "From Baby Eagle to baby stars! Today’s image reveals LBN 777 , also known as the Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas . Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula . It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud , a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars . The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The Orion Nebula , for example, was seen by the Mayans as a cosmic fire of creation . The Coal Sack Nebula forms the head of the Celestial Emu in some Aboriginal cultures. What creature do you see ?",
+  "attribution": "Nicola Bugin"
+}
