@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-18",
+  "apod_title": "Candidate GRB Lens Pair",
+  "work_name": "CANDIDATE.LENS",
+  "label": "namecode - CANDIDATE.LENS | 70.624",
+  "source": null,
+  "prompt": "Visual subject: Candidate GRB Lens Pair.\nScene context from the APOD description: Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA 's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRB s -- again not unusual.\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "Candidate GRB Lens Pair",
+  "visual_context": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA 's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRB s -- again not unusual.",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261218",
+  "explanation": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA 's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRB s -- again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato -- who found the pair using AI -- is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed . If so, this would be the first clear case for the gravitational lensing of GRBs , although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.",
+  "attribution": "NASA , Fermi Mission , Swift Mission ; h/t : D. Palmer"
+}
