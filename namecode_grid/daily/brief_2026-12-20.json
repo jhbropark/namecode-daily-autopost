@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-20",
+  "apod_title": "Solstice: A Year of California Sunsets",
+  "work_name": "SOLSTICE",
+  "label": "namecode - SOLSTICE | 50.239",
+  "source": null,
+  "prompt": "Visual subject: Solstice: A Year of California Sunsets.\nScene context from the APOD description: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too.\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "Solstice: A Year of California Sunsets",
+  "visual_context": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too.",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261220",
+  "explanation": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica , California , USA . The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice , and furthest north of west on the June solstice . Tomorrow is the December solstice , the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere . Solar heating and stored energy in the Earth's surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June.",
+  "attribution": "Aaron Wilhelm"
+}
