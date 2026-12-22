@@ -24,6 +24,10 @@ on:
         description: "Publish reel to the Facebook Page? (true/false)"
         required: false
         default: "true"
+      publish:
+        description: "Explicit approval to perform external posting (true/false)"
+        required: false
+        default: "false"
 
 permissions:
   contents: read
@@ -96,7 +100,8 @@ jobs:
       - name: Publish reel to Instagram
         id: ig
         continue-on-error: true
-        if: ${{ env.IG_ACCESS_TOKEN != '' && github.event.inputs.instagram != 'false' }}
+        # Fail closed: manual dispatch must explicitly set publish=true.
+        if: ${{ env.IG_ACCESS_TOKEN != '' && github.event.inputs.instagram != 'false' && github.event.inputs.publish == 'true' }}
         run: |
           set -o pipefail
           RAW="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}"
@@ -110,7 +115,8 @@ jobs:
       - name: Publish reel to the Facebook Page
         id: fb
         continue-on-error: true
-        if: ${{ env.FB_PAGE_TOKEN != '' && github.event.inputs.facebook != 'false' }}
+        # Fail closed: manual dispatch must explicitly set publish=true.
+        if: ${{ env.FB_PAGE_TOKEN != '' && github.event.inputs.facebook != 'false' && github.event.inputs.publish == 'true' }}
         run: |
           set -o pipefail
           RAW="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}"
@@ -119,6 +125,33 @@ jobs:
             --video-url "$RAW/${{ steps.res.outputs.reel }}" \
             --caption-file "namecode_grid/daily/caption_${{ steps.res.outputs.date }}_reel_facebook.txt" | tee /tmp/fb.txt
           echo "permalink=$(sed -n 's/^permalink: //p' /tmp/fb.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: Write explicit publication status
+        if: ${{ always() }}
+        run: |
+          set -euo pipefail
+          python namecode_grid/publish_status.py \
+            --output /tmp/namecode-reel-publication-status.json \
+            --date "${{ steps.res.outputs.date || github.event.inputs.date || '' }}" \
+            --event "${{ github.event_name }}" \
+            --run-id "${{ github.run_id }}" \
+            --publish-approved "${{ github.event.inputs.publish == 'true' }}" \
+            --gen-outcome "skipped" \
+            --gen-fresh "false" \
+            --ig-outcome "${{ steps.ig.outcome }}" \
+            --fb-outcome "${{ steps.fb.outcome }}" \
+            --ig-log /tmp/ig.txt \
+            --fb-log /tmp/fb.txt \
+            --ig-token-present "${{ env.IG_ACCESS_TOKEN != '' }}" \
+            --fb-token-present "${{ env.FB_PAGE_TOKEN != '' }}"
+
+      - name: Upload publication status artifact
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: namecode-reel-publication-status-${{ github.run_id }}
+          path: /tmp/namecode-reel-publication-status.json
+          if-no-files-found: error
 
       - name: Notify Telegram (status)
         if: ${{ always() && env.TELEGRAM_BOT_TOKEN != '' }}
