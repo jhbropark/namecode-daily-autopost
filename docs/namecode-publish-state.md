@@ -23,3 +23,35 @@
 ## 운영 경계
 
 이 브랜치의 변경은 진단·분류와 증빙 수집만 포함합니다. Instagram 접근 제한 해소, Facebook 토큰 재발급, 게시 재시도, main 병합 및 운영 dispatch는 별도 승인 없이는 수행하지 않습니다.
+
+
+## Reel publish safety update (2026-12-22)
+
+- `namecode-reel-publish.yml` now defaults `publish=false`; both Instagram and Facebook steps require explicit `publish=true`.
+- Every reel dispatch writes a non-secret publication-status artifact using `publish_status.py`.
+- This prevents accidental external retries while Instagram access is restricted or Facebook credentials are unavailable.
+- A successful workflow run is still not publication proof; inspect channel state and live links separately.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
