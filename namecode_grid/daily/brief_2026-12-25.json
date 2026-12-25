@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-25",
+  "apod_title": "Star Forming Region S106: The Celestial Snow Angel",
+  "work_name": "FORMING.CELESTIAL",
+  "label": "namecode - FORMING.CELESTIAL | 2000 ly",
+  "source": null,
+  "prompt": "Visual subject: Star Forming Region S106: The Celestial Snow Angel.\nScene context from the APOD description: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue).\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "Star Forming Region S106: The Celestial Snow Angel",
+  "visual_context": "How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue).",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261225",
+  "explanation": "How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory . At the center there is a massive, hot star called IRS4 (Infrared Source 4) . It has about 20 times the mass of our sun, lies at a distance of approximately 2000 light-years from Earth and it is estimated to be only about 100,000 years old. IRS4 will eventually go supernova and turn into a neutron star or a black hole . For now, the ultraviolet light of this star ionizes the gas around it, which shines as an emission nebula , shaping the wings of the Celestial Snow Angel.",
+  "attribution": "X-ray: NASA / CXC / SAO ; Optical/Infrared: NASA / ESA / STScI / HST , NAOJ / Mauna Kea / Subaru ; Image Processing: NASA / CXC / SAO / L. Frattare"
+}
