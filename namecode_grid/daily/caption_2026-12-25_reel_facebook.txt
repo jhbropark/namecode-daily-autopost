@@ -1,10 +1,12 @@
-FORMING.CELESTIAL — Star Forming Region S106: The Celestial Snow Angel. NASA APOD 2026-12-25.
+한 점의 빛에서 양쪽 날개가 갈라지고, 흰 입자선이 천천히 뒤로 물러나는 장면입니다.
 
-AI 이미지 한 장에서 출발한 9:16 영상입니다. 망원경 사진이 아닙니다.
-A 9:16 clip built from a single AI frame — not from the telescope image.
+NASA APOD의 S106은 별이 만들어지는 영역입니다. 중심의 뜨거운 별 IRS4가 주변 가스를 이온화하고, 그 빛이 Celestial Snow Angel의 날개 같은 방출성운을 만든다고 설명합니다.
 
-Original image: X-ray: NASA / CXC / SAO ; Optical/Infrared: NASA / ESA / STScI / HST , NAOJ / Mauna Kea / Subaru ; Image Processing: NASA / CXC / SAO / L. Frattare / NASA APOD
+이번 9:16 영상은 그 설명문에서 출발한 AI 이미지 한 장을 느린 풀백으로 움직인 작업입니다. 색과 X선 점을 포함한 원본 망원경 사진을 재사용한 것이 아니라, 날개형 필라멘트와 중심광만 흑백으로 남겼습니다.
 
-원본과 해설 / original and write-up: https://science.nasa.gov/apod/?date=261225
+다음에는 날개의 대칭을 더 오래 유지할지, 중심의 빛을 더 가까이 볼지 이어서 확인합니다.
 
-#namecode #nasaapod #forming
+Credit: X-ray: NASA / CXC / SAO; Optical/Infrared: NASA / ESA / STScI / HST, NAOJ / Mauna Kea / Subaru; Image Processing: NASA / CXC / SAO / L. Frattare
+원문과 해설: https://science.nasa.gov/apod/?date=261225
+
+#namecode #S106 #AIart
