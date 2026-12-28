@@ -24,6 +24,14 @@ from mediautil import ffmpeg_exe
 REEL_W, REEL_H = 1080, 1920
 STYLE = ("Dark astronomical scene, fine white particles like stars, high-contrast "
          "monochrome, cinematic film grain. Vertical 9:16.")
+# Keep the source subject in the first position of the prompt. Generic motion/style
+# text is deliberately secondary: the 2026-12-27 output showed that a correct
+# brief alone did not prevent Krea from drifting into an unrelated figure.
+NEGATIVE_CONSTRAINTS = (
+    "Do not introduce or morph into a humanoid, angel, winged figure, face, body, "
+    "bird, butterfly, creature, or unrelated scene unless it is explicitly named "
+    "in PRIMARY SUBJECT. No subject replacement, no identity drift."
+)
 # One motion per day, chosen by date seed — never the same slow zoom twice in a row.
 MOTIONS = [
     "Slow orbital drift around the subject, background stars sliding in parallax.",
@@ -34,7 +42,31 @@ MOTIONS = [
     "The subject rotates almost imperceptibly while star trails arc around it.",
     "Rising vertical drift, as if ascending past the subject through falling dust.",
 ]
-DEFAULT_PROMPT = MOTIONS[0] + " " + STYLE
+DEFAULT_PROMPT = f"{MOTIONS[0]} {STYLE} {NEGATIVE_CONSTRAINTS}"
+
+
+def build_prompt(brief, motion):
+    """Build a subject-first prompt that preserves the reviewed brief anchors."""
+    subject = str(brief.get("visual_subject") or "").strip()
+    context = str(brief.get("visual_context") or "").strip()
+    original = str(brief.get("prompt") or "").strip()
+
+    if subject:
+        scene = f"PRIMARY SUBJECT (must remain recognizable in every frame): {subject}."
+        if context:
+            scene += f" SOURCE-DESCRIBED ANCHORS (keep visible): {context}"
+    elif original:
+        scene = f"PRIMARY SUBJECT (must remain recognizable in every frame): {original}"
+    else:
+        scene = "PRIMARY SUBJECT: the provided start image and its original subject."
+
+    return " ".join((
+        scene,
+        "Animate the provided start image without changing its identity; preserve the named subject and distinguishing features.",
+        f"MOTION (secondary to subject preservation): {motion}",
+        STYLE,
+        NEGATIVE_CONSTRAINTS,
+    ))
 
 
 def krea_video(image_url, prompt):
@@ -111,10 +143,10 @@ def main():
             pass
     # date-seeded motion: a different camera/particle move every day
     motion = random.Random(seed).choice(MOTIONS)
-    prompt = a.prompt or f"{motion} {STYLE}"
-    if brief.get("prompt"):
-        prompt = f"{prompt} Scene: {brief['prompt']}".strip()
+    prompt = a.prompt or build_prompt(brief, motion)
     print(f"[info] motion: {motion}", file=sys.stderr)
+    if not a.prompt:
+        print("[info] prompt gate: subject-first + negative identity-drift constraints", file=sys.stderr)
 
     if a.dry_run:
         print(f"[dry-run] would generate video from {a.image_url}", file=sys.stderr)
