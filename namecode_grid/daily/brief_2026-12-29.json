@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-29",
+  "apod_title": "The Rings and Moons of Uranus",
+  "work_name": "MOON",
+  "label": "namecode - MOON | 93.212",
+  "source": null,
+  "prompt": "Visual subject: The Rings and Moons of Uranus.\nScene context from the APOD description: “ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image , taken by the James Webb Space Telescope , shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light .\nKeep the named subject and its source-described distinguishing features visually legible; do not replace it with an unrelated generic space scene. This is an AI interpretation of text, not a reconstruction of a source photograph.\nStyle: Cinematic dark monochrome generative art. Rendered as fine white particles and light filaments on a pure black background, volumetric, dramatic, monochrome white on black, lots of negative space, high detail.",
+  "visual_subject": "The Rings and Moons of Uranus",
+  "visual_context": "“ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image , taken by the James Webb Space Telescope , shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light .",
+  "visual_review": {
+    "status": "pending",
+    "required": true,
+    "reason": "Check first-frame subject against source context and caption before publication"
+  },
+  "apod_url": "https://science.nasa.gov/apod/?date=261229",
+  "explanation": "“ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image , taken by the James Webb Space Telescope , shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light . Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope . The moons around Uranus , our Moon around Earth, and planets around stars all move according to Kepler’s three laws of planetary motion . These laws describe the shapes of stable orbits and how orbital speed and period depend on distance. Johannes Kepler established his three laws from from Tycho Brahe ’s observations of the motion of Solar System planets , and Isaac Newton later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?",
+  "attribution": "NASA , ESA , CSA , STScI"
+}
