@@ -1,11 +1,12 @@
-MOON — The Rings and Moons of Uranus.
-NASA APOD 2026-12-29.
+어두운 화면 한가운데, 천왕성의 고리와 두 개의 밝은 위성이 천천히 옆으로 미끄러집니다.
 
-APOD 설명문으로 만든 AI 이미지 한 장을 9:16으로 움직였습니다.
-One AI frame from today's APOD description, set in motion at 9:16.
+장면실험 | 이번에는 고리를 크게 흔들지 않고, 고리의 층과 위성의 깊이만 조금씩 밀어 보았습니다. NASA APOD 2026-12-29 「The Rings and Moons of Uranus」는 James Webb Space Telescope가 촬영한 천왕성의 수직 고리와 29개 위성 중 9개를 설명합니다. 이 영상은 그 설명문으로 만든 AI 이미지 한 장을 움직인 해석입니다. 망원경 사진이나 실제 촬영본이 아닙니다.
 
-Original image: NASA , ESA , CSA , STScI / NASA APOD
+화면에는 원문이 설명한 아홉 위성이 모두 보이지 않습니다. 남긴 것은 어두운 천체, 밝은 고리, 몇 개의 위성, 그리고 느린 시차입니다.
 
+다음에는 고리를 더 가까이 당기지 않고, 위성의 간격만 바꾸면 장면이 어떻게 달라질지 봅니다.
+
+Credit: NASA, ESA, CSA, STScI
 APOD: https://science.nasa.gov/apod/?date=261229
 
-#namecode #nasaapod #aiart #moon
+#namecode #천왕성 #AIart
