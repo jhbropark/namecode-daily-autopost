@@ -109,7 +109,6 @@ jobs:
 
       - name: Publish reel to the Facebook Page
         id: fb
-        continue-on-error: true
         if: ${{ env.FB_PAGE_TOKEN != '' && github.event.inputs.facebook != 'false' }}
         run: |
           set -o pipefail
@@ -119,6 +118,12 @@ jobs:
             --video-url "$RAW/${{ steps.res.outputs.reel }}" \
             --caption-file "namecode_grid/daily/caption_${{ steps.res.outputs.date }}_reel_facebook.txt" | tee /tmp/fb.txt
           echo "permalink=$(sed -n 's/^permalink: //p' /tmp/fb.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: Assert Facebook publish completed
+        if: ${{ always() && github.event.inputs.facebook != 'false' && (env.FB_PAGE_TOKEN == '' || steps.fb.outcome != 'success') }}
+        run: |
+          echo "::error::Facebook publish did not complete successfully; refusing a green workflow."
+          exit 1
 
       - name: Notify Telegram (status)
         if: ${{ always() && env.TELEGRAM_BOT_TOKEN != '' }}
